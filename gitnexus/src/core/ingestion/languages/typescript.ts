@@ -146,6 +146,7 @@ import { extractConvexEndpointProperties } from './typescript/convex-endpoint-me
 import { extractToolDefinitions } from './typescript/tool-definitions.js';
 import { typescriptRenameProvider } from './typescript/rename.js';
 import { isJsResolutionConfigFile } from './typescript/resolution-config-files.js';
+
 const extractJsTsRoutes = (...args: Parameters<typeof extractDispatchGuardRoutes>) => [
   ...extractDispatchGuardRoutes(...args),
   ...extractDataRouteTableRoutes(...args),
